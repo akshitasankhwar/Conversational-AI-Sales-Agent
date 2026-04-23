@@ -1,0 +1,15 @@
+# AutoStream AI Agent — Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── LangGraph (agent state machine) ──────────────────────────────────────────
+langgraph>=0.2.0
+langchain-core>=0.3.0
+
+# ── Google Gemini — NEW official SDK (replaces deprecated google-generativeai)
+google-genai>=1.0.0
+
+# ── Environment variables ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Type hints ────────────────────────────────────────────────────────────────
+typing-extensions>=4.0.0

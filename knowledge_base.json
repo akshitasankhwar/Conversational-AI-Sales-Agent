@@ -1,0 +1,56 @@
+{
+  "company": "AutoStream",
+  "tagline": "Automated video editing tools for content creators",
+  "plans": {
+    "basic": {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "price_value": 29,
+      "features": [
+        "10 videos per month",
+        "720p resolution exports",
+        "Basic auto-cut and trim",
+        "Background music library (50 tracks)",
+        "Email support (48-hour response)"
+      ],
+      "best_for": "Beginners and casual creators"
+    },
+    "pro": {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "price_value": 79,
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution exports",
+        "AI-powered captions (20+ languages)",
+        "Advanced auto-edit with scene detection",
+        "Background music library (500+ tracks)",
+        "Brand kit (logos, colors, fonts)",
+        "Priority 24/7 live support",
+        "Team collaboration (up to 3 members)"
+      ],
+      "best_for": "Professional creators and growing channels"
+    }
+  },
+  "policies": {
+    "refund": "No refunds are issued after 7 days from the date of purchase. Refund requests within the first 7 days are processed within 3-5 business days.",
+    "support": "24/7 live support is available exclusively on the Pro plan. Basic plan users receive email support with a 48-hour response window.",
+    "cancellation": "You can cancel your subscription at any time. Access continues until the end of the current billing period.",
+    "free_trial": "We do not currently offer a free trial, but you can request a live demo by contacting our sales team.",
+    "upgrade": "You can upgrade from Basic to Pro at any time. The price difference is prorated for the remaining days in your billing cycle."
+  },
+  "faqs": [
+    {
+      "question": "Can I export videos in 4K on the Basic plan?",
+      "answer": "No, 4K export is only available on the Pro plan. The Basic plan supports up to 720p resolution."
+    },
+    {
+      "question": "Does AutoStream work with YouTube and Instagram?",
+      "answer": "Yes! AutoStream is optimized for all major platforms including YouTube, Instagram, TikTok, Facebook, and Twitter/X."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "We don't offer a free trial currently, but you can book a free live demo with our team."
+    }
+  ]
+}
